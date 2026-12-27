@@ -1,12 +1,12 @@
 {
- "code": 15,
- "name": "2.4",
- "file": "nixdrill-2.4.apk",
- "sha256": "223ee40abbae87e59a56fe19a43f1213741f3ebb7efb1ca4697e270eeff140c4",
- "size": 23462173,
+ "code": 16,
+ "name": "2.5",
+ "file": "nixdrill-2.5.apk",
+ "sha256": "364ffcc418b7eae99e377713a660e7dcf1496ed6be0d1f7b3ba44d6b2187e8a7",
+ "size": 23560513,
  "notes": [
-  "Passwords fill themselves in other apps and websites, after your fingerprint. Turn it on in Passwords.",
-  "Bank and UPI alerts can add your spending by themselves. Turn it on in Money.",
-  "Photograph a bill and it saves the shop, the amount and when the warranty ends."
+  "Jarvis now looks around by itself and puts what matters on Home, with a button to deal with it.",
+  "Ask about anything. It can look on Wikipedia, or ask a bigger AI online if you connect one in Settings.",
+  "Your own data is never sent with a question, and you can see exactly what was."
  ]
 }
