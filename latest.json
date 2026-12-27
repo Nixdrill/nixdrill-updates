@@ -1,0 +1,11 @@
+{
+ "code": 14,
+ "name": "2.3",
+ "file": "nixdrill-2.3.apk",
+ "sha256": "c486922c240db8834d5052bb1af1f4442e14b2ee6e42bbcab99ad32b129ad573",
+ "size": 23376501,
+ "notes": [
+  "The app now updates itself",
+  "Daily encrypted backup to Google Drive or a folder"
+ ]
+}
