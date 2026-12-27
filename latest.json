@@ -1,11 +1,12 @@
 {
- "code": 14,
- "name": "2.3",
- "file": "nixdrill-2.3.apk",
- "sha256": "c486922c240db8834d5052bb1af1f4442e14b2ee6e42bbcab99ad32b129ad573",
- "size": 23376501,
+ "code": 15,
+ "name": "2.4",
+ "file": "nixdrill-2.4.apk",
+ "sha256": "223ee40abbae87e59a56fe19a43f1213741f3ebb7efb1ca4697e270eeff140c4",
+ "size": 23462173,
  "notes": [
-  "The app now updates itself",
-  "Daily encrypted backup to Google Drive or a folder"
+  "Passwords fill themselves in other apps and websites, after your fingerprint. Turn it on in Passwords.",
+  "Bank and UPI alerts can add your spending by themselves. Turn it on in Money.",
+  "Photograph a bill and it saves the shop, the amount and when the warranty ends."
  ]
 }
