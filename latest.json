@@ -1,12 +1,12 @@
 {
- "code": 22,
- "name": "3.0",
- "file": "nixdrill-3.0.apk",
- "sha256": "79ae9b99d324cfd4031b59cfeb5e02e61a03b3138ae9572f30441c84404d2f0b",
- "size": 25319814,
+ "code": 23,
+ "name": "3.1",
+ "file": "nixdrill-3.1.apk",
+ "sha256": "f794edf5f1717ef272872df330d430480930fd1ffad56675ea60d3f3d7c92289",
+ "size": 25649733,
  "notes": [
-  "Photo stacking in Night sky: a video of the Moon or a planet, or a set of star photos, becomes one clean picture.",
-  "Shared costs in Money: see who owes whom, with a polite reminder ready to send.",
-  "Savings and loans: deposits, funds and EMIs in one picture, and when each one ends."
+  "Explore: news and new research about what you're into, with More for as long as you like.",
+  "17 lessons with live diagrams to play with, from black holes to atoms and AI.",
+  "Ten questions, true or false, put in order, element hunt, and a quiz on any topic."
  ]
 }
