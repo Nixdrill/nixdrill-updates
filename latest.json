@@ -1,12 +1,12 @@
 {
- "code": 16,
- "name": "2.5",
- "file": "nixdrill-2.5.apk",
- "sha256": "364ffcc418b7eae99e377713a660e7dcf1496ed6be0d1f7b3ba44d6b2187e8a7",
- "size": 23560513,
+ "code": 17,
+ "name": "2.6",
+ "file": "nixdrill-2.6.apk",
+ "sha256": "0088db3932529a74941319d7fe3e80df099dc3ccc7782b687d791af93df4d7cf",
+ "size": 23555937,
  "notes": [
-  "Jarvis now looks around by itself and puts what matters on Home, with a button to deal with it.",
-  "Ask about anything. It can look on Wikipedia, or ask a bigger AI online if you connect one in Settings.",
-  "Your own data is never sent with a question, and you can see exactly what was."
+  "Installs on your phone again. Google blocked 2.4 and 2.5 because they could read notifications, so that part is gone.",
+  "To add spending, share or paste the bank's message, or scan the bill. Both are in Money.",
+  "New since 2.3: passwords that fill themselves, and Jarvis looking around by itself."
  ]
 }
