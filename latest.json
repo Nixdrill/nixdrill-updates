@@ -1,12 +1,12 @@
 {
- "code": 25,
- "name": "3.3",
- "file": "nixdrill-3.3.apk",
- "sha256": "8bc6b42da58d40aee13eb823123472b65ec8e4a15ba7836f812c50fac3819786",
- "size": 25946905,
+ "code": 26,
+ "name": "3.4",
+ "file": "nixdrill-3.4.apk",
+ "sha256": "0145ec733db8bcca1b305cd730c80d8cc09ec0feb4caa8974db1cb4bfce14bbb",
+ "size": 25983125,
  "notes": [
-  "Calendar: to-dos, reminders, birthdays, bills, trips, episodes and the night sky, all on one page.",
-  "Side menu: find any page or anything of yours.",
-  "Watchlist: type the numbers, Finished counts every episode, a reminder for what comes next, and suggestions."
+  "Picture QR codes, made new: the squares arrange themselves to match the picture, so it stays clear.",
+  "Your signature: a code with your name, initials and hobbies, in nine designs.",
+  "Show it off: the code fills the screen and moves while it can still be scanned."
  ]
 }
