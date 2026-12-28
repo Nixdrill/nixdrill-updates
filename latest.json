@@ -1,12 +1,12 @@
 {
- "code": 29,
- "name": "4.0",
- "file": "nixdrill-4.0.apk",
- "sha256": "0832bc823db5e746b136f496523ec27016d642fdac28e9b24940bc377820e0be",
- "size": 15299512,
+ "code": 30,
+ "name": "4.1",
+ "file": "nixdrill-4.1.apk",
+ "sha256": "b3246f034142041263a14b45c8f7d79279a08d9ffdf73cb367e6e75f12bec43f",
+ "size": 15400184,
  "notes": [
-  "Your days in one scroll, an evening wrap-up, and a Home for your trips. Ask what you did last Sunday",
-  "Teach rules in plain words, see what the month will cost, and sign, merge, shrink or hide numbers in papers",
-  "Arrange Home, pick an app icon, add three new widgets, and run a health check. The app is almost half the size"
+  "The calculator now reads your app. Type =food spent this month in a cell, and it keeps itself up to date.",
+  "Turn cells into charts, and sort and filter any table from its headings.",
+  "Ask \"What if I buy a 40,000 telescope?\", slide a number to see what follows, or aim for a result and let the app work backwards."
  ]
 }
