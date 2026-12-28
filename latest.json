@@ -1,12 +1,11 @@
 {
- "code": 23,
- "name": "3.1",
- "file": "nixdrill-3.1.apk",
- "sha256": "f794edf5f1717ef272872df330d430480930fd1ffad56675ea60d3f3d7c92289",
- "size": 25649733,
+ "code": 24,
+ "name": "3.2",
+ "file": "nixdrill-3.2.apk",
+ "sha256": "2e7d22f6021d33f82357f9fd661e8948e38c3005a6904a6284bf7c7a21606bae",
+ "size": 25822029,
  "notes": [
-  "Explore: news and new research about what you're into, with More for as long as you like.",
-  "17 lessons with live diagrams to play with, from black holes to atoms and AI.",
-  "Ten questions, true or false, put in order, element hunt, and a quiz on any topic."
+  "My games: a list like your watchlist, with covers, release dates, scores and makers filled in from the title, and your own hours.",
+  "Picture QR codes: 70 pictures from Apex, anime, movies, web series, space and big games, or your own photo."
  ]
 }
