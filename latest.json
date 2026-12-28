@@ -1,12 +1,12 @@
 {
- "code": 26,
- "name": "3.4",
- "file": "nixdrill-3.4.apk",
- "sha256": "0145ec733db8bcca1b305cd730c80d8cc09ec0feb4caa8974db1cb4bfce14bbb",
- "size": 25983125,
+ "code": 27,
+ "name": "3.5",
+ "file": "nixdrill-3.5.apk",
+ "sha256": "e44a07d6cfb04a38a7d83866fad2d99a2f76fbeb011b628e2dc177a8543a3922",
+ "size": 26050885,
  "notes": [
-  "Picture QR codes, made new: the squares arrange themselves to match the picture, so it stays clear.",
-  "Your signature: a code with your name, initials and hobbies, in nine designs.",
-  "Show it off: the code fills the screen and moves while it can still be scanned."
+  "Calculator: say what you want to work out and answer one short question at a time.",
+  "Calculator: arrows, a pad to slide on, headings that stay, and Go to find anything.",
+  "Calculator: formulas and errors explained in plain words."
  ]
 }
