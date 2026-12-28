@@ -1,13 +1,12 @@
 {
- "code": 21,
- "name": "2.9",
- "file": "nixdrill-2.9.apk",
- "sha256": "1d25d1160e6af1f4d2a12978247edeeb86d966ac41afde2ea9c002f3a414af9f",
- "size": 25163454,
+ "code": 22,
+ "name": "3.0",
+ "file": "nixdrill-3.0.apk",
+ "sha256": "79ae9b99d324cfd4031b59cfeb5e02e61a03b3138ae9572f30441c84404d2f0b",
+ "size": 25319814,
  "notes": [
-  "Letters explained, with the date saved",
-  "A five-minute lesson a day, with a quiz",
-  "Read it later, and have it read aloud",
-  "Decide: weigh your options"
+  "Photo stacking in Night sky: a video of the Moon or a planet, or a set of star photos, becomes one clean picture.",
+  "Shared costs in Money: see who owes whom, with a polite reminder ready to send.",
+  "Savings and loans: deposits, funds and EMIs in one picture, and when each one ends."
  ]
 }
