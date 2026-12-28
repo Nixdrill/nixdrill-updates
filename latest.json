@@ -1,12 +1,12 @@
 {
- "code": 27,
- "name": "3.5",
- "file": "nixdrill-3.5.apk",
- "sha256": "e44a07d6cfb04a38a7d83866fad2d99a2f76fbeb011b628e2dc177a8543a3922",
- "size": 26050885,
+ "code": 28,
+ "name": "3.6",
+ "file": "nixdrill-3.6.apk",
+ "sha256": "2c62c2c1162a756694f083715af617398124ebc5d68114ddfbfa15cca101e959",
+ "size": 26108281,
  "notes": [
-  "Calculator: say what you want to work out and answer one short question at a time.",
-  "Calculator: arrows, a pad to slide on, headings that stay, and Go to find anything.",
-  "Calculator: formulas and errors explained in plain words."
+  "Everything connects by itself: a trip finds its papers, notes, costs and people.",
+  "Connections, in the side menu, shows it all as a map you can tap and turn.",
+  "Ask for everything about Goa, or anyone, and get it in one answer."
  ]
 }
