@@ -1,11 +1,12 @@
 {
- "code": 24,
- "name": "3.2",
- "file": "nixdrill-3.2.apk",
- "sha256": "2e7d22f6021d33f82357f9fd661e8948e38c3005a6904a6284bf7c7a21606bae",
- "size": 25822029,
+ "code": 25,
+ "name": "3.3",
+ "file": "nixdrill-3.3.apk",
+ "sha256": "8bc6b42da58d40aee13eb823123472b65ec8e4a15ba7836f812c50fac3819786",
+ "size": 25946905,
  "notes": [
-  "My games: a list like your watchlist, with covers, release dates, scores and makers filled in from the title, and your own hours.",
-  "Picture QR codes: 70 pictures from Apex, anime, movies, web series, space and big games, or your own photo."
+  "Calendar: to-dos, reminders, birthdays, bills, trips, episodes and the night sky, all on one page.",
+  "Side menu: find any page or anything of yours.",
+  "Watchlist: type the numbers, Finished counts every episode, a reminder for what comes next, and suggestions."
  ]
 }
