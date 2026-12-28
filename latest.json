@@ -1,12 +1,12 @@
 {
- "code": 28,
- "name": "3.6",
- "file": "nixdrill-3.6.apk",
- "sha256": "2c62c2c1162a756694f083715af617398124ebc5d68114ddfbfa15cca101e959",
- "size": 26108281,
+ "code": 29,
+ "name": "4.0",
+ "file": "nixdrill-4.0.apk",
+ "sha256": "0832bc823db5e746b136f496523ec27016d642fdac28e9b24940bc377820e0be",
+ "size": 15299512,
  "notes": [
-  "Everything connects by itself: a trip finds its papers, notes, costs and people.",
-  "Connections, in the side menu, shows it all as a map you can tap and turn.",
-  "Ask for everything about Goa, or anyone, and get it in one answer."
+  "Your days in one scroll, an evening wrap-up, and a Home for your trips. Ask what you did last Sunday",
+  "Teach rules in plain words, see what the month will cost, and sign, merge, shrink or hide numbers in papers",
+  "Arrange Home, pick an app icon, add three new widgets, and run a health check. The app is almost half the size"
  ]
 }
