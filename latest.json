@@ -1,12 +1,12 @@
 {
- "code": 17,
- "name": "2.6",
- "file": "nixdrill-2.6.apk",
- "sha256": "0088db3932529a74941319d7fe3e80df099dc3ccc7782b687d791af93df4d7cf",
- "size": 23555937,
+ "code": 18,
+ "name": "2.7",
+ "file": "nixdrill-2.7.apk",
+ "sha256": "122d610f3c8c3b3adc148f99962e2218ae4fd7d459c0cb6239e5856114e99b7b",
+ "size": 24211062,
  "notes": [
-  "Installs on your phone again. Google blocked 2.4 and 2.5 because they could read notifications, so that part is gone.",
-  "To add spending, share or paste the bank's message, or scan the bill. Both are in Money.",
-  "New since 2.3: passwords that fill themselves, and Jarvis looking around by itself."
+  "Night sky is here, under Tools: tonight's score, the best nights ahead, sky events and space station passes.",
+  "Point the phone to find planets, the Milky Way and galaxies, and get camera settings for your own telescopes.",
+  "Find darker places near you, keep a sky journal, and switch the whole app to a dim red screen at the telescope."
  ]
 }
