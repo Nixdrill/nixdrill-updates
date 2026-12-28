@@ -1,11 +1,13 @@
 {
- "code": 20,
- "name": "2.8.1",
- "file": "nixdrill-2.8.1.apk",
- "sha256": "b7d05b44dc533164e487294f8002329ce1295dbd4b427bc08ec827c1d8dbfc5f",
- "size": 24770078,
+ "code": 21,
+ "name": "2.9",
+ "file": "nixdrill-2.9.apk",
+ "sha256": "1d25d1160e6af1f4d2a12978247edeeb86d966ac41afde2ea9c002f3a414af9f",
+ "size": 25163454,
  "notes": [
-  "Jarvis and Friday are drawn anew, as anime portraits",
-  "They look at you, blink, breathe and speak"
+  "Letters explained, with the date saved",
+  "A five-minute lesson a day, with a quiz",
+  "Read it later, and have it read aloud",
+  "Decide: weigh your options"
  ]
 }
