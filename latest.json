@@ -1,12 +1,11 @@
 {
- "code": 19,
- "name": "2.8",
- "file": "nixdrill-2.8.apk",
- "sha256": "51b6ff7191850b9656bfca1d899eeddd5de4a1442dbb71dd4bfaab6cd1edd632",
- "size": 24277522,
+ "code": 20,
+ "name": "2.8.1",
+ "file": "nixdrill-2.8.1.apk",
+ "sha256": "b7d05b44dc533164e487294f8002329ce1295dbd4b427bc08ec827c1d8dbfc5f",
+ "size": 24770078,
  "notes": [
-  "Your assistant has a face. Choose Jarvis or Friday, and they look at you, blink, and move their lips as they speak.",
-  "Each has a matching voice from your phone and a manner of their own, with a dry remark now and then.",
-  "Pick how they address you, or just say \"Switch to Friday\" or \"Call me Captain\"."
+  "Jarvis and Friday are drawn anew, as anime portraits",
+  "They look at you, blink, breathe and speak"
  ]
 }
