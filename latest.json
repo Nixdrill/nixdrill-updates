@@ -1,12 +1,12 @@
 {
- "code": 33,
- "name": "4.4",
- "file": "nixdrill-4.4.apk",
- "sha256": "f452da3779bf44a34e8b3e463f26c22e5108aa703d4f1dbba03d8c1b97fa3ce4",
- "size": 16021435,
+ "code": 34,
+ "name": "4.5",
+ "file": "nixdrill-4.5.apk",
+ "sha256": "3e5ac1437dfc074132cf7afa4e7465c4655e1ae6b27c45cc844fdc7c2a0ef236",
+ "size": 16213375,
  "notes": [
-  "Complaints: say what went wrong with an order, a refund or a bank, and get a firm letter ready to send.",
-  "It waits for the answer with you, and writes the next, firmer letter if you need one.",
-  "On your computer: type in your notes and sheets from a laptop on your home Wi-Fi."
+  "Adventures: your assistant tells a story aloud, and your choices and a die decide how it ends. Four worlds, or an idea of your own.",
+  "Japanese: phrases the way heroes say them, letters you write with your finger, and a score for how you say them.",
+  "Comics and books: read your own files. Comics glide from frame to frame, and books can be read to you."
  ]
 }
