@@ -1,12 +1,12 @@
 {
- "code": 32,
- "name": "4.3",
- "file": "nixdrill-4.3.apk",
- "sha256": "4242327cde10d5a1fc74fe646f4e3704fab3b6779012beffbcf111c8bd1dfaa2",
- "size": 15949033,
+ "code": 33,
+ "name": "4.4",
+ "file": "nixdrill-4.4.apk",
+ "sha256": "f452da3779bf44a34e8b3e463f26c22e5108aa703d4f1dbba03d8c1b97fa3ce4",
+ "size": 16021435,
  "notes": [
-  "Clip studio: lay up to three videos over your main clip, place them with your fingers, and save the film to your gallery.",
-  "Cut the kill feed, minimap or weapons out of an Apex recording, and add a live kill counter.",
-  "Captions, slow motion, zoom punches, and a button that finds the fights by their noise."
+  "Complaints: say what went wrong with an order, a refund or a bank, and get a firm letter ready to send.",
+  "It waits for the answer with you, and writes the next, firmer letter if you need one.",
+  "On your computer: type in your notes and sheets from a laptop on your home Wi-Fi."
  ]
 }
