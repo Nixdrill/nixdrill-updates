@@ -1,12 +1,12 @@
 {
- "code": 34,
- "name": "4.5",
- "file": "nixdrill-4.5.apk",
- "sha256": "3e5ac1437dfc074132cf7afa4e7465c4655e1ae6b27c45cc844fdc7c2a0ef236",
- "size": 16213375,
+ "code": 35,
+ "name": "4.6",
+ "file": "nixdrill-4.6.apk",
+ "sha256": "977f5eff2f38da2ee0a94e13f949cca3a0503b62dfb133b3e536cabfe26272dc",
+ "size": 16258193,
  "notes": [
-  "Adventures: your assistant tells a story aloud, and your choices and a die decide how it ends. Four worlds, or an idea of your own.",
-  "Japanese: phrases the way heroes say them, letters you write with your finger, and a score for how you say them.",
-  "Comics and books: read your own files. Comics glide from frame to frame, and books can be read to you."
+  "My Apex style: one tap cuts your health, teammates, kills and damage, and weapon out of one recording. Save your own layout and new films start with it.",
+  "Quick cut: watch at up to 4x, mark the good parts and keep only those.",
+  "Crop, zoom, rotate and flip the main clip, seven transitions, and a zoom that glides in on a fight."
  ]
 }
