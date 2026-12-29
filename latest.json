@@ -1,12 +1,12 @@
 {
- "code": 31,
- "name": "4.2",
- "file": "nixdrill-4.2.apk",
- "sha256": "5c63b824ed6c7ef3781049482204ef12a101bf533f90810d8c9c1509502d9758",
- "size": 15792771,
+ "code": 32,
+ "name": "4.3",
+ "file": "nixdrill-4.3.apk",
+ "sha256": "4242327cde10d5a1fc74fe646f4e3704fab3b6779012beffbcf111c8bd1dfaa2",
+ "size": 15949033,
  "notes": [
-  "Make your own pages: tell the assistant \"make me a tracker for my telescope sessions\", or anything else.",
-  "Share a suspicious message or screenshot to \"Is this a scam?\".",
-  "Undo after deleting, quick actions on the app icon, pinned pages, and a sound for each kind of reminder."
+  "Clip studio: lay up to three videos over your main clip, place them with your fingers, and save the film to your gallery.",
+  "Cut the kill feed, minimap or weapons out of an Apex recording, and add a live kill counter.",
+  "Captions, slow motion, zoom punches, and a button that finds the fights by their noise."
  ]
 }
