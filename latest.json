@@ -1,12 +1,12 @@
 {
- "code": 30,
- "name": "4.1",
- "file": "nixdrill-4.1.apk",
- "sha256": "b3246f034142041263a14b45c8f7d79279a08d9ffdf73cb367e6e75f12bec43f",
- "size": 15400184,
+ "code": 31,
+ "name": "4.2",
+ "file": "nixdrill-4.2.apk",
+ "sha256": "5c63b824ed6c7ef3781049482204ef12a101bf533f90810d8c9c1509502d9758",
+ "size": 15792771,
  "notes": [
-  "The calculator now reads your app. Type =food spent this month in a cell, and it keeps itself up to date.",
-  "Turn cells into charts, and sort and filter any table from its headings.",
-  "Ask \"What if I buy a 40,000 telescope?\", slide a number to see what follows, or aim for a result and let the app work backwards."
+  "Make your own pages: tell the assistant \"make me a tracker for my telescope sessions\", or anything else.",
+  "Share a suspicious message or screenshot to \"Is this a scam?\".",
+  "Undo after deleting, quick actions on the app icon, pinned pages, and a sound for each kind of reminder."
  ]
 }
