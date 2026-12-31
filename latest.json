@@ -1,12 +1,12 @@
 {
- "code": 36,
- "name": "4.7",
- "file": "nixdrill-4.7.apk",
- "sha256": "7dd09ee89ac87bb90f99f8f87131cc671bf38ac990a828043d403619bc978539",
- "size": 16346949,
+ "code": 41,
+ "name": "5.0.1",
+ "file": "nixdrill-5.0.1.apk",
+ "sha256": "1afeb63923f1c5a8584979d3b2a37a6a933d9e17de26050b680404e873b3bfef",
+ "size": 16908447,
  "notes": [
-  "Find moments: Jarvis reads your Apex recording and finds your kills, assists, knocks, big damage and the champion screen. Pick the ones to keep and get a film in your layout.",
-  "Ask Jarvis: \"Make a video of my best 5 kills\".",
-  "Send recordings from your PC to this phone over your home Wi-Fi. It stays off until you turn it on, on the On your computer page."
+  "Clip studio: 39 effects, 28 transitions, badges and speed curves.",
+  "The search starts by itself. Pick moments and get one clip with 5 to 25 seconds around each.",
+  "Voice-over, written captions, templates and covers."
  ]
 }
