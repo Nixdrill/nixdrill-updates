@@ -1,12 +1,12 @@
 {
- "code": 41,
- "name": "5.0.1",
- "file": "nixdrill-5.0.1.apk",
- "sha256": "1afeb63923f1c5a8584979d3b2a37a6a933d9e17de26050b680404e873b3bfef",
- "size": 16908447,
+ "code": 43,
+ "name": "5.1",
+ "file": "nixdrill-5.1.apk",
+ "sha256": "6d4829913e40c1445ace128f3580ea44616174a43010cf94dc394a8e8a0cac80",
+ "size": 17831529,
  "notes": [
-  "Clip studio: 39 effects, 28 transitions, badges and speed curves.",
-  "The search starts by itself. Pick moments and get one clip with 5 to 25 seconds around each.",
-  "Voice-over, written captions, templates and covers."
+  "Space library: 21,800 objects, who found them and when.",
+  "When to see each one, and all its pictures to save.",
+  "Ask Jarvis: when can I see Saturn?"
  ]
 }
