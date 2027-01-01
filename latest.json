@@ -1,12 +1,12 @@
 {
- "code": 43,
- "name": "5.1",
- "file": "nixdrill-5.1.apk",
- "sha256": "6d4829913e40c1445ace128f3580ea44616174a43010cf94dc394a8e8a0cac80",
- "size": 17831529,
+ "code": 44,
+ "name": "5.1.1",
+ "file": "nixdrill-5.1.1.apk",
+ "sha256": "7fc3e1c9483b90722cf30aac141dad865a9a1930936312f55a79b0d73bfcfe78",
+ "size": 17838821,
  "notes": [
-  "Space library: 21,800 objects, who found them and when.",
-  "When to see each one, and all its pictures to save.",
+  "Space library: pictures now show only the object itself.",
+  "21,800 objects, who found them and when to see them.",
   "Ask Jarvis: when can I see Saturn?"
  ]
 }
