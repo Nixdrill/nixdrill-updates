@@ -1,12 +1,12 @@
 {
- "code": 44,
- "name": "5.1.1",
- "file": "nixdrill-5.1.1.apk",
- "sha256": "7fc3e1c9483b90722cf30aac141dad865a9a1930936312f55a79b0d73bfcfe78",
- "size": 17838821,
+ "code": 46,
+ "name": "6.0.1",
+ "file": "nixdrill-6.0.1.apk",
+ "sha256": "43bd1681ff53bf1b59bf43ab64b1169d5e09038fa08a27162878059d58f15bb5",
+ "size": 25058516,
  "notes": [
-  "Space library: pictures now show only the object itself.",
-  "21,800 objects, who found them and when to see them.",
-  "Ask Jarvis: when can I see Saturn?"
+  "New library: films, shows, anime, books and games.",
+  "New Home and menus. Press and hold a tab for more.",
+  "Release calendar, and where to watch or play."
  ]
 }
